@@ -1,0 +1,15 @@
+{
+  "archive": "imagenetv2-matched-frequency.tar.gz",
+  "sha256": "f0c37fdf925916b19ea1323cd9a2208cdb6959ba2c32eef2a7fc393835c9ca7c",
+  "n": 10000,
+  "nclass": 1000,
+  "per_class": 10,
+  "unique_files": 10000,
+  "unique_hashes": 10000,
+  "image_modes": {
+    "RGB": 10000
+  },
+  "image_formats": {
+    "JPEG": 10000
+  }
+}

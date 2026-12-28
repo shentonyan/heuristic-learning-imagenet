@@ -103,3 +103,9 @@ The final discriminant study was exploratory and used only development data afte
 
 [The package inventory](results/package-provenance.json) records the byte digests for original experiment scripts, numerical artifacts and records from the two earlier bundles. Path-dependent originals are available for provenance in [original-scripts](results/original-scripts/). Use the organized entry points above to run the study. English reports and the HTML builder replace the earlier localized presentation, screenshots and packaging utilities. The root checksums cover the organized files. The release manifest covers all large score arrays. Downloaded datasets, upstream working copies, third-party weights, Python packages, temporary compilation output and duplicate hard links are represented by their sources or installation steps.
 
+
+## Archive verification records
+
+The [ImageNetV2 manifest](imagenet/6.3/preparation/v2/manifest.csv) includes per-image dimensions, encoding, size and SHA-256. The optional check_data.py utility needs Python 3.11 or later and Pillow. Run it in a scratch folder containing the original Matched Frequency tarball to recreate the manifest and summary. It extracts the dataset and writes files in that folder.
+
+The [transfer log](results/transfer.log), [download log](results/retrieve.log), [array reconstruction log](results/reconstruction.log) and [replay log](results/replay.log) record the independent round trip of the scores-v1 release. The main branch includes these post-release checks. The score files and evaluation code are unchanged from the tagged release.
