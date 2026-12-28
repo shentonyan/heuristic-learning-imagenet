@@ -1,0 +1,142 @@
+[
+  {
+    "path": "val.tar",
+    "bytes": 6744924160,
+    "sha256": "c7e06a6c0baccf06d8dbeb6577d71efff84673a5dbdd50633ab44f8ea0456ae0"
+  },
+  {
+    "path": "v2/imagenetv2-matched-frequency.tar.gz",
+    "bytes": 1264079360,
+    "sha256": "f0c37fdf925916b19ea1323cd9a2208cdb6959ba2c32eef2a7fc393835c9ca7c"
+  },
+  {
+    "path": "labels/ILSVRC2012_devkit_t12.tar.gz",
+    "bytes": 2568145,
+    "sha256": "b59243268c0d266621fd587d2018f69e906fb22875aca0e295b48cafaa927953"
+  },
+  {
+    "path": "labels/tf-val.txt",
+    "bytes": 500000,
+    "sha256": "313fc3f23c864dde9183c9a368809065765dd1b657a6904fded44e3e46d34604"
+  },
+  {
+    "path": "weights/alexnet-owt-7be5be79.pth",
+    "bytes": 244408911,
+    "sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02"
+  },
+  {
+    "path": "weights/resnet18-f37072fd.pth",
+    "bytes": 46830571,
+    "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec"
+  },
+  {
+    "path": "bnn/imagenet/6.2/model/bias.npz",
+    "bytes": 14526,
+    "sha256": "fbb92a6e7456523f5c503044dbb064b32f527a3d8c2d39dc74fea4c3a8a542b7"
+  },
+  {
+    "path": "bnn/imagenet/6.2/model/channel_axes.npz",
+    "bytes": 348083,
+    "sha256": "1342b907fe380dce11a241ddd01f522fd46397324ebf179dce22160e3024d642"
+  },
+  {
+    "path": "bnn/imagenet/6.2/model/color.npz",
+    "bytes": 120942,
+    "sha256": "3750a1b0a378c9f528feabd059ec4162f4e34e3ce6bb6565754869d10ac7b555"
+  },
+  {
+    "path": "bnn/imagenet/6.2/model/density.npz",
+    "bytes": 3643856,
+    "sha256": "2f6c208c5ac71a054514decba552f3365f3e72cc7025fb675fd50a8b8f61e4a7"
+  },
+  {
+    "path": "bnn/imagenet/6.2/model/kernel.npz",
+    "bytes": 6700520,
+    "sha256": "362a3e80d705787fa011fd5540f7dcb5c9cfaae8a11cd43328fa53c52bbc776d"
+  },
+  {
+    "path": "bnn/imagenet/6.2/model/kernel_head.npz",
+    "bytes": 6548399,
+    "sha256": "88403e3166262598c6c342a00d4ae666d1be4fada1dd4ef53ae5fc3719a74fb1"
+  },
+  {
+    "path": "bnn/imagenet/6.2/model/opponent.npz",
+    "bytes": 409070,
+    "sha256": "6228ccb44d3f1a9ec454d02bfdaa8a63afdce5e088fdd89e32e20e378958057f"
+  },
+  {
+    "path": "bnn/imagenet/6.2/model/opregion.npz",
+    "bytes": 3382382,
+    "sha256": "9a1fe709c9613f5dbad53810bf4602fc0a5714d0ea16517bc41468763a09a210"
+  },
+  {
+    "path": "bnn/imagenet/6.2/model/projection.npz",
+    "bytes": 41086003,
+    "sha256": "278164bf535c97c4394b27c7c7f4688da05a6782270184dcce014af954bf10db"
+  },
+  {
+    "path": "bnn/imagenet/6.2/model/region.npz",
+    "bytes": 1907822,
+    "sha256": "c31b22ad8a8ef6a948f7183a50522cffd4fb65eff307a25b728ae922544e4cc1"
+  },
+  {
+    "path": "bnn/imagenet/6.2/model/shape.npz",
+    "bytes": 166830,
+    "sha256": "b270ad98e248b60182438a4c5a1d09441fe4ee3f2dc1fb5d322ea22efe8c24a4"
+  },
+  {
+    "path": "bnn/imagenet/6.2/model/stack.npz",
+    "bytes": 977860,
+    "sha256": "d9962e41a38b5086bc2f483203471adf364c52fa5bd88a14412df225449d0a7d"
+  },
+  {
+    "path": "bnn/imagenet/6.3/model/data.pt",
+    "bytes": 65197749,
+    "sha256": "a4464d7572c30c4390dc0676ef354e207d60446f52ada644ebe590c4a21ff001"
+  },
+  {
+    "path": "bnn/imagenet/6.3/training/choice/data.pt",
+    "bytes": 65197749,
+    "sha256": "286d4ced0b5c6e146535dc7565384b6bf6a1a500706a95cf53963fcfff3df068"
+  },
+  {
+    "path": "bnn/imagenet/6.3/preparation/final.npz",
+    "bytes": 17937550,
+    "sha256": "33c294520ec03e1452e490a0453428f676818f23cebf82d51e0ac39174e8ae85"
+  },
+  {
+    "path": "bnn/imagenet/6.3/preparation/train-files.npz",
+    "bytes": 49098102,
+    "sha256": "3737282a9e531296b73f6c1fe04068d56dd226525b1ed3a3cd8eeb6e17d48758"
+  },
+  {
+    "path": "bnn/imagenet/6.3/training/observation.pt",
+    "bytes": 1273735,
+    "sha256": "30df94a24d2b461dfba762f5bd6e53071c13ccaae9f35fb1acdc543716809bf2"
+  },
+  {
+    "path": "bnn/imagenet/6.3/training/order.npy",
+    "bytes": 10089464,
+    "sha256": "b0f141027a3820b42a3a15452a0b4701068b372b59e194e8953ac99d2329c4d7"
+  },
+  {
+    "path": "bnn/imagenet/6.2/evaluation/v2.csv.gz",
+    "bytes": 838496,
+    "sha256": "bc51b1e06630d6e8290add07c75e489a79cf02266a9e0ee03df625d674f0c1b7"
+  },
+  {
+    "path": "bnn/imagenet/6.2/evaluation/valid.csv.gz",
+    "bytes": 3162020,
+    "sha256": "0ccfeedfd4147c048a358567c8ab23377b48acfa9a6b6f3e82d7f198c1c47050"
+  },
+  {
+    "path": "bnn/imagenet/6.3/evaluation/v2.csv.gz",
+    "bytes": 838204,
+    "sha256": "ddd34d9bd55f7ae5514308e4029f2618d9486a3b57407cd1152ea2cbb935db57"
+  },
+  {
+    "path": "bnn/imagenet/6.3/evaluation/valid.csv.gz",
+    "bytes": 3162041,
+    "sha256": "d50124143070eeaaa50f1eab10cd4530b8b8b52d9e88eb427d98928a9b9099e5"
+  }
+]

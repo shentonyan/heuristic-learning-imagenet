@@ -1,0 +1,7 @@
+{
+  "time": "After the 300-image reproducibility check, before evaluating the new method on test and valid",
+  "why": "The published 6.2 rankings and the local pixel run disagreed on 3/300 first labels and 70/300 entire top-five lists. Also one valid hash differs. Recompute all 60000 images for the auxiliary 6.2 scores.",
+  "primary": "Same independent formula as plan.json. Use local 6.2 for all images. Show cached version separately as independent_archive. All frozen 6.3 weights unchanged.",
+  "diagnostic": "Use all 1000 fresh 6.2 margins instead of ordinal bonuses. Search only on dev. Report the selected continuous rule as a further separate experiment. Prior-aligned comparison uses equal rank treatment for ResNet and the main rank variant. No use of test performance to set parameters.",
+  "plan_sha256": "2ed7edf6b866af1768e7a1ceb105cfbc6f27756aa437deb5a8dbe5daf7083b36"
+}

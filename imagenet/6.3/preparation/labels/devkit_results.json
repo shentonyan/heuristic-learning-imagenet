@@ -1,0 +1,8 @@
+{
+  "devkit_md5": "fa75699e90414af021442c21a62c3abf",
+  "devkit_sha256": "b59243268c0d266621fd587d2018f69e906fb22875aca0e295b48cafaa927953",
+  "devkit_classes": 1000,
+  "devkit_validation": 50000,
+  "tf_labels_sha256": "313fc3f23c864dde9183c9a368809065765dd1b657a6904fded44e3e46d34604",
+  "mismatches": 0
+}

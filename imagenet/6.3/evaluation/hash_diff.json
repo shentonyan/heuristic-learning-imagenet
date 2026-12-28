@@ -1,0 +1,14 @@
+{
+  "ILSVRC2012_val_00019877.JPEG": {
+    "published": "ac2d4ba96d9b7c5b9f28a5c116479e8288425ad240f02d8b2439a56102ab8c86",
+    "official": "75413aece0dc58bcd9d4b89f664ab04cee3ade28317d81aeace455029e0000ba",
+    "size": 507596,
+    "format": "JPEG",
+    "mode": "CMYK",
+    "dimensions": [
+      614,
+      461
+    ],
+    "label": "998"
+  }
+}

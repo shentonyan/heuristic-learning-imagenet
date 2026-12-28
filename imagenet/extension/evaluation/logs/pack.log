@@ -1,0 +1,8 @@
+cached base-float 8000
+cached sal72-float 8000
+cached full-float 8000
+packed test
+cached base-float 50000
+cached sal72-float 50000
+cached full-float 50000
+packed valid

@@ -1,0 +1,34 @@
+{
+  "labels_source": "https://raw.githubusercontent.com/tensorflow/models/2dd332f51fda25f291331af4dca125f5fb9674d6/research/slim/datasets/imagenet_2012_validation_synset_labels.txt",
+  "labels_sha256": "313fc3f23c864dde9183c9a368809065765dd1b657a6904fded44e3e46d34604",
+  "labels": 50000,
+  "classes": 1000,
+  "6.2": {
+    "predictions_sha256": "0ccfeedfd4147c048a358567c8ab23377b48acfa9a6b6f3e82d7f198c1c47050",
+    "files": 50000,
+    "unique_reported_sha256": 49971,
+    "class_mapping_matches": true,
+    "ground_truth_differences": 0,
+    "top1": 29648,
+    "top5": 39727,
+    "top1_pct": 59.296,
+    "top5_pct": 79.454
+  },
+  "6.3": {
+    "predictions_sha256": "d50124143070eeaaa50f1eab10cd4530b8b8b52d9e88eb427d98928a9b9099e5",
+    "files": 50000,
+    "unique_reported_sha256": 49971,
+    "class_mapping_matches": true,
+    "ground_truth_differences": 0,
+    "top1": 32997,
+    "top5": 41948,
+    "top1_pct": 65.994,
+    "top5_pct": 83.896
+  },
+  "paired_top1": {
+    "both": 26888,
+    "only_6.2": 2760,
+    "only_6.3": 6109,
+    "neither": 14243
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "repository": "https://github.com/Trinkle23897/beating-neural-nets",
+  "commit": "aac624e3ac3682996f44d6da2a541bda2cda7ade",
+  "question": "Does the frozen, image-independent non-neural candidate outperform the earlier paired TorchVision ResNet-18 V1 top-1 result?",
+  "development": "ImageNetV2 Matched Frequency, first 2 per class sorted by SHA256(hl-split-1: + image_sha256_hex), 2000 total",
+  "primary": "ImageNet-1K 50000 file validation, no selection on the new validation results",
+  "secondary": "ImageNetV2 remaining 8 per class, 8000 images",
+  "score_rule": "For each image and head standardize raw response by its class standard deviation. Multiply both original frequency penalty and density correction by 1.25. Average heads and combine the three views. Add fixed bonuses at the top 5 positions of the non-neural 6.2 classifier. No neural inputs or gradient optimization.",
+  "views": [
+    "base",
+    "sal72",
+    "full"
+  ],
+  "view_weights": [
+    0.5,
+    0.3,
+    0.2
+  ],
+  "head_mix": 0.5,
+  "density": 1.25,
+  "frequency": 1.25,
+  "bonus62": [
+    1,
+    0.6,
+    0.42,
+    0.3,
+    0.22
+  ],
+  "winner": "independent",
+  "criterion": "highest Top-1 from the pre-evaluation development grid, no test set selection",
+  "ablations": [
+    "archive62",
+    "original63",
+    "float63",
+    "base62",
+    "sal_single",
+    "views_single",
+    "views_both",
+    "independent",
+    "resnet18"
+  ],
+  "secondary_exploratory": [
+    "two_views",
+    "balanced_soft",
+    "balanced_ipf",
+    "two_balanced_ipf",
+    "rank_prior_independent",
+    "rank_prior_resnet18"
+  ],
+  "rank_prior_control": "top-5 ordinal scores [0,-0.85,-1.3,-1.65,-1.9], remaining -8, IPF temperature 1, applied identically to both arms",
+  "statistics": "paired per-class bootstrap 10000 resamples; intervals are conditional on this model and these evaluation pools",
+  "holdout_note": "Earlier aggregate and original per-image results for both datasets exist. No blind collection of new images. JPEG hashes, labels and previous CNN predictions do not enter the proposed prediction function."
+}

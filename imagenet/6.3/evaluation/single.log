@@ -1,0 +1,8 @@
+v2 random 500 additional 12
+v2 hl done
+v2 alexnet done
+v2 resnet18 done
+valid random 500 additional 64
+valid hl done
+valid alexnet done
+valid resnet18 done

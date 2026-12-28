@@ -1,0 +1,500 @@
+[
+  {
+    "study": "extension",
+    "file": "classes.json",
+    "size": 13488,
+    "sha256": "e1b7bd760737c9aaa4bb95d92e1c2069312b2fe24f79f01cf97d806c6cf3cd9a"
+  },
+  {
+    "study": "extension",
+    "file": "hl/accelerate.py",
+    "size": 2155,
+    "sha256": "ed8841b1b01374e867d1350bb8bbf3c43cd0da5ab186adc9e74bda7e70b2400f"
+  },
+  {
+    "study": "extension",
+    "file": "hl/addendum.json",
+    "size": 887,
+    "sha256": "c06ed5bfc7d0ae3add4d28972b57728457025fca22a9d28196865ef55f950671"
+  },
+  {
+    "study": "extension",
+    "file": "hl/audit_image.py",
+    "size": 1842,
+    "sha256": "4f9d95174059a1fd4dc04d327246502a2784338d12210a803194e572a0058b3e"
+  },
+  {
+    "study": "extension",
+    "file": "hl/cache/dense_selection.json",
+    "size": 703,
+    "sha256": "bedc17a8a1da86e752aa8ff387698ee03933d3326dc7299a2d64f02d592dc823"
+  },
+  {
+    "study": "extension",
+    "file": "hl/cache/dev-audit62.csv",
+    "size": 9524,
+    "sha256": "582bd16a42edac46d3481b859ad4a6fa74ab5521bdab06f558f85d81a00dca95"
+  },
+  {
+    "study": "extension",
+    "file": "hl/cache/dev-direct-dense.csv",
+    "size": 7814,
+    "sha256": "bb1a311a2536a5aa2997e14b14dededbedfbb8df35db4346442d89cd0ff225d0"
+  },
+  {
+    "study": "extension",
+    "file": "hl/cache/dev-direct.csv",
+    "size": 7906,
+    "sha256": "30ef23489e6e2e8182af33a6c03d61a5dd3264ae48e12d51ce5b34d12e8523a8"
+  },
+  {
+    "study": "extension",
+    "file": "hl/cache/dev-predictions.csv",
+    "size": 985558,
+    "sha256": "3e99a73359da6aa5a9a1675c5cc0c15a18c7be7a169edf9214cf6e4f06374846"
+  },
+  {
+    "study": "extension",
+    "file": "hl/cache/dev-summary.json",
+    "size": 10620,
+    "sha256": "16aaa304e7e5e68a0cb8a22f84699fce2eebb90cb1b6574c3ea1fa0e235c6afe"
+  },
+  {
+    "study": "extension",
+    "file": "hl/cache/discriminant.json",
+    "size": 3151,
+    "sha256": "0d2f8eb05f09120ccd75c4685320f1d8df1f330a942c0c74f6f2804d6f9f7ab2"
+  },
+  {
+    "study": "extension",
+    "file": "hl/cache/test-audit62.csv",
+    "size": 9504,
+    "sha256": "e4f0e2f961497f10bbaa4a78adad5c8da712587bb3a695a2dddac2692487cdd1"
+  },
+  {
+    "study": "extension",
+    "file": "hl/cache/test-direct-dense.csv",
+    "size": 7780,
+    "sha256": "8bc4dbcf4e6b186d8eb32c8e42c251b0dfe04876d3650dff172d07efd6f16f32"
+  },
+  {
+    "study": "extension",
+    "file": "hl/cache/test-direct.csv",
+    "size": 7884,
+    "sha256": "3204de722489755b0d3ef3d2d2af55ed364ee97f38708ddb2aeec09c2c14aceb"
+  },
+  {
+    "study": "extension",
+    "file": "hl/cache/test-predictions.csv",
+    "size": 3938419,
+    "sha256": "be166bcafe08659b5dcbc0d5328d61bd9abfd794b8e43b952b641930459fe230"
+  },
+  {
+    "study": "extension",
+    "file": "hl/cache/test-summary.json",
+    "size": 10932,
+    "sha256": "e5839e402552a13640d0595a2de6b670b233a664b2f433adf5a9c8d4a7056ecd"
+  },
+  {
+    "study": "extension",
+    "file": "hl/cache/tuning.json",
+    "size": 20406,
+    "sha256": "3950912b60fc8fc4f10683d9c482ca012b1a3919e06a5feea66b18c0a335b968"
+  },
+  {
+    "study": "extension",
+    "file": "hl/cache/valid-audit62.csv",
+    "size": 7388,
+    "sha256": "bf047ffc2414acbba8c539160a2212a6800cb825e964bf60841b27a50d4e52ae"
+  },
+  {
+    "study": "extension",
+    "file": "hl/cache/valid-direct-dense.csv",
+    "size": 5750,
+    "sha256": "395a0d055199816707a630761f38be3bd0fe2303d62cab9945b8c9a4cd05873e"
+  },
+  {
+    "study": "extension",
+    "file": "hl/cache/valid-direct.csv",
+    "size": 5851,
+    "sha256": "71001cd1319471b503688330a96ee6018441d1a4b5945b8a17cc7b73ebc10b55"
+  },
+  {
+    "study": "extension",
+    "file": "hl/cache/valid-predictions.csv",
+    "size": 23554152,
+    "sha256": "1352d21480731ac663057667f9d5f8d1e25de0226bd1774ae68b8d6574adc969"
+  },
+  {
+    "study": "extension",
+    "file": "hl/cache/valid-summary.json",
+    "size": 11092,
+    "sha256": "46094c14ce192de0978e9f8f56ec9dc57d893d56b1e84da3cd4cc4dc4410b33e"
+  },
+  {
+    "study": "extension",
+    "file": "hl/check_batch.py",
+    "size": 552,
+    "sha256": "df523b072c4bf6d431d44ce70ad9454f73a23cb61c6cc8e9ce5fe2653fc8f725"
+  },
+  {
+    "study": "extension",
+    "file": "hl/choose.py",
+    "size": 1585,
+    "sha256": "5a856e71b63fafb264fe46100b8497ce33bd32146cab3cdb8e1f7606e8b28455"
+  },
+  {
+    "study": "extension",
+    "file": "hl/classify.py",
+    "size": 2433,
+    "sha256": "879bad8fc1f926eea00f871b227624845e03925ce11367ce58ad3fb38ae51cde"
+  },
+  {
+    "study": "extension",
+    "file": "hl/dataflow.py",
+    "size": 2338,
+    "sha256": "94e10315c87e1daaebdf443f11df2450fc98f014664a9b9cc1c8cc7cc7b2c17d"
+  },
+  {
+    "study": "extension",
+    "file": "hl/dense.py",
+    "size": 1217,
+    "sha256": "8e7b12b8e3b9831df77540ea5d67774e9708d743118ba2bb04283bffc30145b4"
+  },
+  {
+    "study": "extension",
+    "file": "hl/devselect.py",
+    "size": 651,
+    "sha256": "cd784c4a68922f5f8fd133bcf83cbb516a30171d9b2ba5ed2c0d02c761c0040c"
+  },
+  {
+    "study": "extension",
+    "file": "hl/discriminant.py",
+    "size": 3534,
+    "sha256": "e5eb2fdc56ed659d2b85258b42044e2c2ff326d5b97bffb9029a2516920f5f72"
+  },
+  {
+    "study": "extension",
+    "file": "hl/evaldev.py",
+    "size": 1705,
+    "sha256": "2f4d2b3f9e21734d03870a1cc0c42f08c8da6930f14ead161b6bcf92c327fb96"
+  },
+  {
+    "study": "extension",
+    "file": "hl/evaluate_hl.py",
+    "size": 3553,
+    "sha256": "c36baad4ac608822fedc581e85d6a63e605285ffc58cc3a0e412faf811502073"
+  },
+  {
+    "study": "extension",
+    "file": "hl/extract.py",
+    "size": 5765,
+    "sha256": "d833e3b08224f8767d262443d3428337ea4fe05fad087aa897de2149b73d59c4"
+  },
+  {
+    "study": "extension",
+    "file": "hl/fit.json",
+    "size": 3741,
+    "sha256": "34dd60bb2fca40aca01018cb55284266cdcd22c03e73c8e7ece08b778d8ad598"
+  },
+  {
+    "study": "extension",
+    "file": "hl/heads.py",
+    "size": 1579,
+    "sha256": "779479dedc7f8e4e86c0862f7082ab4fbfc7f5aa2bc95ccf023584f9930ab72c"
+  },
+  {
+    "study": "extension",
+    "file": "hl/neighbors.py",
+    "size": 9404,
+    "sha256": "bf7227272a38d5577f9f5f76b3c31f01a6628cc5b47909150d12e490765c307f"
+  },
+  {
+    "study": "extension",
+    "file": "hl/plan.json",
+    "size": 2106,
+    "sha256": "2ed7edf6b866af1768e7a1ceb105cfbc6f27756aa437deb5a8dbe5daf7083b36"
+  },
+  {
+    "study": "extension",
+    "file": "hl/refresh62.py",
+    "size": 4960,
+    "sha256": "354a7b03c86db5288bc32e8b3007d06ae23aa667fb40dd7afc60bb936c2efc88"
+  },
+  {
+    "study": "extension",
+    "file": "hl/rerank.py",
+    "size": 3329,
+    "sha256": "f79af38c3e5889436d5e2984775d2cbc579e7321aa2844f8053bfbcd581d5c79"
+  },
+  {
+    "study": "extension",
+    "file": "hl/rescore.py",
+    "size": 4335,
+    "sha256": "83fca1d74cb7271245a24db648b89ca5cc8b55124cb656ab79fecab20b21a604"
+  },
+  {
+    "study": "extension",
+    "file": "hl/transductive.py",
+    "size": 8282,
+    "sha256": "2ddef1bcc58306280bbee6c0c3f894c60bf2790b66941695e0481a89d77ee2a1"
+  },
+  {
+    "study": "extension",
+    "file": "hl/validate62.py",
+    "size": 1300,
+    "sha256": "01e6817c0f28a9614ff22236553cc080afc17e3f333db8c4dabb83875155b103"
+  },
+  {
+    "study": "extension",
+    "file": "logs/aux.log",
+    "size": 361,
+    "sha256": "b796eb99b589297d5f7ad20be687be97b20835efb638730a619ce4297504c8bc"
+  },
+  {
+    "study": "extension",
+    "file": "logs/batch.log",
+    "size": 1254,
+    "sha256": "16ef36cc8a0c0b8ff805d02d58615ff3519a2b7555876f7d924f641d139c784a"
+  },
+  {
+    "study": "extension",
+    "file": "logs/check_direct.log",
+    "size": 134,
+    "sha256": "03c06f2e780d092fcd053d3c1cd98e4f1bdeb004e5f9267bcca4bfc2a222ef88"
+  },
+  {
+    "study": "extension",
+    "file": "logs/check_direct_dense.log",
+    "size": 151,
+    "sha256": "d2c193a5a85f78eb6067c7d0fed9fde17f1bbcc5ae9c374f5e15ccaaa8a87605"
+  },
+  {
+    "study": "extension",
+    "file": "logs/dev.log",
+    "size": 948,
+    "sha256": "e8c1b2635c5ee703e8d371869348823eaeec88815a3e50e546a7161765f0dab9"
+  },
+  {
+    "study": "extension",
+    "file": "logs/devselect.log",
+    "size": 608,
+    "sha256": "67fe257ee9e2ae71fc05a731d802b94b4e61ea71fd2777ee54a637a2afc5d2d6"
+  },
+  {
+    "study": "extension",
+    "file": "logs/direct.log",
+    "size": 195,
+    "sha256": "a95833107cc9b7e4b52ec6bc7d8d331f87b04b8494ee17be3dc5bce908c172e2"
+  },
+  {
+    "study": "extension",
+    "file": "logs/direct_dense.log",
+    "size": 195,
+    "sha256": "a95833107cc9b7e4b52ec6bc7d8d331f87b04b8494ee17be3dc5bce908c172e2"
+  },
+  {
+    "study": "extension",
+    "file": "logs/fit.log",
+    "size": 1032,
+    "sha256": "49802a724a14732d01882c48110a8eea874523bad3003274cfe9ce7f37d18bfd"
+  },
+  {
+    "study": "extension",
+    "file": "logs/fresh.log",
+    "size": 2570,
+    "sha256": "f20aebb2eeed95406abeb2181dc2f620fb527cb2d8976cc846488bd7bbf1b294"
+  },
+  {
+    "study": "extension",
+    "file": "logs/grid.log",
+    "size": 1434,
+    "sha256": "ed66613efc716dcc73ba88d343400372038ff969ece2db2673d6fa51a75b5b8c"
+  },
+  {
+    "study": "extension",
+    "file": "logs/pack.log",
+    "size": 176,
+    "sha256": "7a0197da2196c2550fc5cbb669782df2c0191eb3a043ca41133b0cea47c52b3c"
+  },
+  {
+    "study": "extension",
+    "file": "logs/production.log",
+    "size": 8063,
+    "sha256": "9908903922cea34a790850a8a2637b1892456cd7f11405be88ff43561c60d0ed"
+  },
+  {
+    "study": "extension",
+    "file": "logs/round1.txt",
+    "size": 660,
+    "sha256": "c2a2ab44ccfa78e9f9b39fa841718cdc08a697aedd36b24336217795f6605d0b"
+  },
+  {
+    "study": "extension",
+    "file": "manifest.json",
+    "size": 32667,
+    "sha256": "aa10f57ad91c89721c087553086701075ddcef2f5a516672746dea4dbdd03736"
+  },
+  {
+    "study": "extension",
+    "file": "prepare_hl.py",
+    "size": 3195,
+    "sha256": "b66c296c564531982a283507372fcd0cd399ee8add7c9675460abef065523d0a"
+  },
+  {
+    "study": "extension",
+    "file": "runs/v2.csv",
+    "size": 1587709,
+    "sha256": "09678402211f612f6d6e257e9650a01876f67620e9e4c67744922be35a567cd3"
+  },
+  {
+    "study": "extension",
+    "file": "runs/valid.csv",
+    "size": 6891080,
+    "sha256": "488c8a4f136cad904b97ac72f869f558b09ab7b5cfd391801718fbcf01056fb0"
+  },
+  {
+    "study": "replication",
+    "file": "classes.csv",
+    "size": 25401,
+    "sha256": "a1f385314dac886944b41a25a3a4eda554d540c76197776916ce9eb9d6764066"
+  },
+  {
+    "study": "replication",
+    "file": "four-check.txt",
+    "size": 817,
+    "sha256": "08490ec3d655e40f99e0c01042ddb9d03f76740a6d7398c0e1d1344763c1c49d"
+  },
+  {
+    "study": "replication",
+    "file": "gpu.log",
+    "size": 6260,
+    "sha256": "9b73a1acdc8a435f1497106ae8b9440ddb88934bf0cfa98f0a0b55a6a1c3339c"
+  },
+  {
+    "study": "replication",
+    "file": "hash_diff.json",
+    "size": 354,
+    "sha256": "130f573326db2655ca3989b4557e6a3cea060ab67d79044e63a6c69913d35864"
+  },
+  {
+    "study": "replication",
+    "file": "labels/check_devkit.py",
+    "size": 1989,
+    "sha256": "4a64b296f64d8467e33d7fad6b73cb02bb0ff643dc110068ed8d1677e9a3c06c"
+  },
+  {
+    "study": "replication",
+    "file": "labels/devkit_results.json",
+    "size": 315,
+    "sha256": "eb764c1ed725cef6a24b0a821be40af550c76e570c3946e42a3c6390d37f41ea"
+  },
+  {
+    "study": "replication",
+    "file": "labels/recount.py",
+    "size": 3909,
+    "sha256": "2a8fb35eb472cf206417a3949e6be0132dcb87c4d8ba5c36dc9dcaf0a0cafbff"
+  },
+  {
+    "study": "replication",
+    "file": "labels/results.json",
+    "size": 1095,
+    "sha256": "d2f28e7c1335de1f04467fc2c259a6536b0f85da1c8922d20eb1aad9de650b17"
+  },
+  {
+    "study": "replication",
+    "file": "manifest.json",
+    "size": 32667,
+    "sha256": "aa10f57ad91c89721c087553086701075ddcef2f5a516672746dea4dbdd03736"
+  },
+  {
+    "study": "replication",
+    "file": "manifest_audit.py",
+    "size": 3671,
+    "sha256": "aede68346f65af5fde76afc1dd9c331f55dd5502aa9cb7c2afdf8e652a5e50a0"
+  },
+  {
+    "study": "replication",
+    "file": "prepare_repeat.py",
+    "size": 3959,
+    "sha256": "996a6ca623562581ebb52d9ade65dd4c2fc2dcfdd62f224fcbffc94805b590fe"
+  },
+  {
+    "study": "replication",
+    "file": "reference/v2.csv.gz",
+    "size": 751786,
+    "sha256": "b2fcf2b2490607511257fcd1ac9f05f0c7eb10396e6be902c5ef609678ff45d9"
+  },
+  {
+    "study": "replication",
+    "file": "reference/valid.csv.gz",
+    "size": 2728163,
+    "sha256": "4e3f8b6b731bb44ef05bdfbe46628aecd5c1fb4372755add32c15d226a1a35a0"
+  },
+  {
+    "study": "replication",
+    "file": "repo-check.txt",
+    "size": 1704,
+    "sha256": "f5cbaaa84775980d93d66b6c799728c2ab0d686a104ad1428b4dee3459764140"
+  },
+  {
+    "study": "replication",
+    "file": "run_images.py",
+    "size": 7712,
+    "sha256": "510d6b0846b685d6d7d6e14c7c283e2668baebc4e31b41e2d954d57a86bd2299"
+  },
+  {
+    "study": "replication",
+    "file": "runs/env.json",
+    "size": 457,
+    "sha256": "1d7f83b3a7b8c8becb0358ef86b2c83fd792a79234c83588e62aa78dd2009e66"
+  },
+  {
+    "study": "replication",
+    "file": "runs/v2.csv",
+    "size": 1782614,
+    "sha256": "cf139ed596aabce71a8e0c5f6bf996af153296474b23cd662db8ab76e579979a"
+  },
+  {
+    "study": "replication",
+    "file": "runs/v2_single.csv",
+    "size": 140531,
+    "sha256": "441f44ba3582fa42f0ffd963809157d74020e001ff93eddf2bdade8d386069b9"
+  },
+  {
+    "study": "replication",
+    "file": "runs/valid.csv",
+    "size": 7864551,
+    "sha256": "40b2afa6a726834facac3b4a9127b7c22c0b12265355f0e01429a4e0acaeb692"
+  },
+  {
+    "study": "replication",
+    "file": "runs/valid_single.csv",
+    "size": 112639,
+    "sha256": "777bfd5938fd4b9225f8caec21ed51d9c76708f8e9a4537f5e1abe3bca34f6d9"
+  },
+  {
+    "study": "replication",
+    "file": "score.py",
+    "size": 7425,
+    "sha256": "d523f1a65ed2226f6cde3e99871dd136f02813b9ca18f5a1a52e9ec1cbc233e3"
+  },
+  {
+    "study": "replication",
+    "file": "single.log",
+    "size": 164,
+    "sha256": "450cf357698fb16e8fa4f848dd43a9f13830b32666328419a6a50beef3d4fbee"
+  },
+  {
+    "study": "replication",
+    "file": "single.py",
+    "size": 3278,
+    "sha256": "de5d61347c4319ab03d6064d00960a64f714ba355aa38d0d8ca3e190dcf169fe"
+  },
+  {
+    "study": "replication",
+    "file": "summary.json",
+    "size": 272165,
+    "sha256": "1979be33d013ca39468124ff30166444343f8ae4e9671cbf7a884b9e28389740"
+  }
+]

@@ -1,0 +1,36 @@
+heuristic_noop_mean vs lbg_native_best {'higher': 53, 'lower': 2, 'equal': 2}
+heuristic_noop_mean vs agent57_mean {'lower': 37, 'higher': 19, 'equal': 1}
+heuristic_mean_256 vs nn_mean_256 {'higher': 7, 'lower': 3, 'equal': 1}
+HalfCheetah, five starts 14,921.29
+alexnet 17.38 ms p95
+resnet18 20.98 ms p95
+ImageNet 6.2 29648/50000 (59.296%) top-1, 39727/50000 (79.454%) top-5, 21.54 ms p95
+ImageNetV2 6.2 4420/10000 (44.200%) top-1, 6522/10000 (65.220%) top-5, 21.79 ms p95
+ImageNet 6.3 32997/50000 (65.994%) top-1, 41948/50000 (83.896%) top-5, 20.77 ms p95
+ImageNetV2 6.3 5212/10000 (52.120%) top-1, 7143/10000 (71.430%) top-5, 21.00 ms p95
+fashion 10000 accuracy {'whole_hard': 93.61, 'cnn': 94.77}
+omni 400 accuracy {'whole_supervised': 90.0, 'cnn': 93.25}
+camvid 171 miou {'local': 45.1, 'cnn': 55.2, 'cnn_grid': 47.1}
+nyu 654 rmse {'oriented': 0.83, 'cnn': 0.71, 'cnn_grid': 0.72}
+CIFAR-100 val tiny.py 3259/5000 (65.18%)
+CIFAR-100 val single.py 3507/5000 (70.14%)
+CIFAR-100 val 70.py 3502/5000 (70.04%)
+CIFAR-100 val 75.py 3754/5000 (75.08%)
+CIFAR-100 val 81.py 4058/5000 (81.16%)
+CIFAR-100 test tiny.py 6675/10000 (66.75%)
+CIFAR-100 test single.py 6999/10000 (69.99%)
+CIFAR-100 test 70.py 7064/10000 (70.64%)
+CIFAR-100 test 75.py 7554/10000 (75.54%)
+CIFAR-100 test 81.py 8115/10000 (81.15%)
+Go 6.2 cold pachi 0/512 0.0%
+Go 6.2 cold gnu 0/512 0.0%
+Go 6.2 cold kata 0/512 0.0%
+Go 6.2 endpoint pachi 80/512 15.6%
+Go 6.2 endpoint gnu 81/512 15.8%
+Go 6.2 endpoint kata 3/512 0.6%
+Go 6.3 cold pachi 1/512 0.2%
+Go 6.3 cold gnu 3/512 0.6%
+Go 6.3 cold kata 1/512 0.2%
+Go 6.3 endpoint pachi 384/512 75.0%
+Go 6.3 endpoint gnu 279/512 54.5%
+Go 6.3 endpoint kata 64/512 12.5%

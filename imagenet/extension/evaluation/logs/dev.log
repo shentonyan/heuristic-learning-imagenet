@@ -1,0 +1,19 @@
+Fisher {'sizes': (480, 384, 288, 204, 144, 102, 72, 51, 36), 'k': 992, 'dim': 62, 'side': 40, 'ctx': 'surround', 'cell': 3, 'route': 9, 'temperature': 1.0, 'weight': 2.0, 'upper': 4.0, 'strength': 0.25} GPU NVIDIA GeForce RTX 5070 batch 6
+dev base 1002 2000 30.2 im/s 4.22 GB
+dev base 2000 2000 30.8 im/s 4.22 GB
+dev base 2000 2000 30.8 im/s 4.22 GB
+dev sal72 1002 2000 43.2 im/s 4.22 GB
+dev sal72 2000 2000 43.5 im/s 4.22 GB
+dev sal72 2000 2000 43.5 im/s 4.22 GB
+dev center86 1002 2000 48.0 im/s 4.22 GB
+dev center86 2000 2000 48.2 im/s 4.22 GB
+dev center86 2000 2000 48.2 im/s 4.22 GB
+dev square 1002 2000 59.0 im/s 4.22 GB
+dev square 2000 2000 59.0 im/s 4.22 GB
+dev square 2000 2000 59.0 im/s 4.22 GB
+dev sal55 1002 2000 45.6 im/s 4.22 GB
+dev sal55 2000 2000 46.0 im/s 4.22 GB
+dev sal55 2000 2000 46.0 im/s 4.22 GB
+dev full 1002 2000 56.9 im/s 4.22 GB
+dev full 2000 2000 56.3 im/s 4.22 GB
+dev full 2000 2000 56.2 im/s 4.22 GB

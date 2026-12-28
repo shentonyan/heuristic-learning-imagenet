@@ -1,0 +1,177 @@
+{
+  "trials": [
+    {
+      "features": 8,
+      "quadratic": 0.0,
+      "weight": 0.25,
+      "n1": 1087,
+      "n5": 1484,
+      "gained": 14,
+      "lost": 29
+    },
+    {
+      "features": 8,
+      "quadratic": 0.0,
+      "weight": 1.0,
+      "n1": 1066,
+      "n5": 1469,
+      "gained": 19,
+      "lost": 55
+    },
+    {
+      "features": 8,
+      "quadratic": 0.25,
+      "weight": 0.25,
+      "n1": 1086,
+      "n5": 1483,
+      "gained": 16,
+      "lost": 32
+    },
+    {
+      "features": 8,
+      "quadratic": 0.25,
+      "weight": 1.0,
+      "n1": 1065,
+      "n5": 1465,
+      "gained": 20,
+      "lost": 57
+    },
+    {
+      "features": 8,
+      "quadratic": 0.75,
+      "weight": 0.25,
+      "n1": 1080,
+      "n5": 1482,
+      "gained": 17,
+      "lost": 39
+    },
+    {
+      "features": 8,
+      "quadratic": 0.75,
+      "weight": 1.0,
+      "n1": 1039,
+      "n5": 1445,
+      "gained": 29,
+      "lost": 92
+    },
+    {
+      "features": 17,
+      "quadratic": 0.0,
+      "weight": 0.25,
+      "n1": 1092,
+      "n5": 1485,
+      "gained": 15,
+      "lost": 25
+    },
+    {
+      "features": 17,
+      "quadratic": 0.0,
+      "weight": 1.0,
+      "n1": 1086,
+      "n5": 1460,
+      "gained": 22,
+      "lost": 38
+    },
+    {
+      "features": 17,
+      "quadratic": 0.25,
+      "weight": 0.25,
+      "n1": 1094,
+      "n5": 1485,
+      "gained": 16,
+      "lost": 24
+    },
+    {
+      "features": 17,
+      "quadratic": 0.25,
+      "weight": 1.0,
+      "n1": 1086,
+      "n5": 1469,
+      "gained": 24,
+      "lost": 40
+    },
+    {
+      "features": 17,
+      "quadratic": 0.75,
+      "weight": 0.25,
+      "n1": 1090,
+      "n5": 1485,
+      "gained": 16,
+      "lost": 28
+    },
+    {
+      "features": 17,
+      "quadratic": 0.75,
+      "weight": 1.0,
+      "n1": 1077,
+      "n5": 1446,
+      "gained": 26,
+      "lost": 51
+    },
+    {
+      "features": 20,
+      "quadratic": 0.0,
+      "weight": 0.25,
+      "n1": 1091,
+      "n5": 1489,
+      "gained": 15,
+      "lost": 26
+    },
+    {
+      "features": 20,
+      "quadratic": 0.0,
+      "weight": 1.0,
+      "n1": 1085,
+      "n5": 1473,
+      "gained": 22,
+      "lost": 39
+    },
+    {
+      "features": 20,
+      "quadratic": 0.25,
+      "weight": 0.25,
+      "n1": 1091,
+      "n5": 1492,
+      "gained": 15,
+      "lost": 26
+    },
+    {
+      "features": 20,
+      "quadratic": 0.25,
+      "weight": 1.0,
+      "n1": 1083,
+      "n5": 1468,
+      "gained": 24,
+      "lost": 43
+    },
+    {
+      "features": 20,
+      "quadratic": 0.75,
+      "weight": 0.25,
+      "n1": 1088,
+      "n5": 1491,
+      "gained": 16,
+      "lost": 30
+    },
+    {
+      "features": 20,
+      "quadratic": 0.75,
+      "weight": 1.0,
+      "n1": 1078,
+      "n5": 1443,
+      "gained": 25,
+      "lost": 49
+    }
+  ],
+  "reference": 1102,
+  "best": {
+    "features": 17,
+    "quadratic": 0.25,
+    "weight": 0.25,
+    "n1": 1094,
+    "n5": 1485,
+    "gained": 16,
+    "lost": 24
+  },
+  "advance": false
+}

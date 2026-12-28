@@ -1,0 +1,36 @@
+{
+  "recount_agrees": true,
+  "splits": {
+    "fashion": {
+      "dictionary_images": 32768,
+      "train_images": 60000,
+      "test_inputs": 10000,
+      "identical_decoded": 0
+    },
+    "omni": {
+      "dictionary_images": 19264,
+      "train_images": 19280,
+      "test_inputs": 400,
+      "identical_decoded": 0
+    },
+    "nyu": {
+      "dictionary_images": 768,
+      "train_images": 795,
+      "test_inputs": 654,
+      "identical_decoded": 0
+    },
+    "camvid": {
+      "dictionary_images": 320,
+      "train_images": 367,
+      "test_inputs": 233,
+      "identical_decoded": 0,
+      "unseen_video_frames": 171
+    },
+    "holdback/camvid": {
+      "dictionary_images": 320,
+      "train_images": 367,
+      "test_inputs": 101,
+      "identical_decoded": 0
+    }
+  }
+}

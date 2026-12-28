@@ -1,0 +1,16 @@
+6.2 loaded 66280136
+dev audited 25 280.53
+dev audited 50 283.8
+dev audited 75 286.92
+dev audited 100 338.72
+dev 100 100 80
+test audited 25 342.38
+test audited 50 345.48
+test audited 75 348.28
+test audited 100 351.28
+test 100 97 72
+valid audited 25 367.12
+valid audited 50 373.77
+valid audited 75 377.42
+valid audited 100 380.08
+valid 100 100 78

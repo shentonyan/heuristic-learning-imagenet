@@ -1,0 +1,74 @@
+capture (1, 320, 224, 3) 0.0 max alloc GB 0.232
+capture (1, 224, 320, 3) 0.0 max alloc GB 0.232
+capture (1, 192, 384, 3) 0.0 max alloc GB 0.235
+capture (1, 272, 272, 3) 0.0 max alloc GB 0.236
+capture (1, 384, 192, 3) 0.0 max alloc GB 0.237
+dev v62 100 2000 8.38 im/s
+dev v62 1000 2000 34.19 im/s
+dev v62 2000 2000 39.75 im/s
+dev v62 2000 2000 39.75 im/s
+dev matching direct top1 and top5 100 100 100
+test v62 100 8000 47.06 im/s
+test v62 1000 8000 50.47 im/s
+test v62 2000 8000 50.81 im/s
+test v62 3000 8000 51.13 im/s
+test v62 4000 8000 51.22 im/s
+test v62 5000 8000 51.05 im/s
+test v62 6000 8000 51.06 im/s
+test v62 7000 8000 51.05 im/s
+test v62 8000 8000 51.09 im/s
+test v62 8000 8000 51.09 im/s
+test matching direct top1 and top5 100 100 100
+valid v62 100 50000 27.59 im/s
+valid v62 1000 50000 46.92 im/s
+valid v62 2000 50000 49.5 im/s
+valid v62 3000 50000 50.58 im/s
+valid v62 4000 50000 51.4 im/s
+valid v62 5000 50000 51.81 im/s
+valid v62 6000 50000 51.81 im/s
+valid v62 7000 50000 51.69 im/s
+valid v62 8000 50000 51.79 im/s
+valid v62 9000 50000 51.95 im/s
+valid v62 10000 50000 51.44 im/s
+valid v62 11000 50000 51.68 im/s
+valid v62 12000 50000 51.8 im/s
+valid v62 13000 50000 51.89 im/s
+valid v62 14000 50000 51.95 im/s
+valid v62 15000 50000 51.92 im/s
+valid v62 16000 50000 51.97 im/s
+valid v62 17000 50000 52.05 im/s
+valid v62 18000 50000 52.15 im/s
+valid v62 19000 50000 52.24 im/s
+valid v62 20000 50000 52.28 im/s
+valid v62 21000 50000 52.35 im/s
+valid v62 22000 50000 52.37 im/s
+valid v62 23000 50000 52.41 im/s
+valid v62 24000 50000 52.47 im/s
+valid v62 25000 50000 52.53 im/s
+valid v62 26000 50000 52.58 im/s
+valid v62 27000 50000 52.62 im/s
+valid v62 28000 50000 52.69 im/s
+valid v62 29000 50000 52.77 im/s
+valid v62 30000 50000 52.87 im/s
+valid v62 31000 50000 52.94 im/s
+valid v62 32000 50000 53.03 im/s
+valid v62 33000 50000 53.14 im/s
+valid v62 34000 50000 53.22 im/s
+valid v62 35000 50000 53.29 im/s
+valid v62 36000 50000 53.37 im/s
+valid v62 37000 50000 53.45 im/s
+valid v62 38000 50000 53.52 im/s
+valid v62 39000 50000 53.57 im/s
+valid v62 40000 50000 53.63 im/s
+valid v62 41000 50000 53.69 im/s
+valid v62 42000 50000 53.75 im/s
+valid v62 43000 50000 53.82 im/s
+valid v62 44000 50000 53.87 im/s
+valid v62 45000 50000 53.94 im/s
+valid v62 46000 50000 54.01 im/s
+valid v62 47000 50000 54.08 im/s
+valid v62 48000 50000 54.19 im/s
+valid v62 49000 50000 54.32 im/s
+valid v62 50000 50000 54.42 im/s
+valid v62 50000 50000 54.42 im/s
+valid matching direct top1 and top5 100 100 100

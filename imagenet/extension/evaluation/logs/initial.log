@@ -1,0 +1,43 @@
+dev original63 1057 52.85 71.65
+dev resnet18 1144 57.2 79.7
+dev archive62 907 45.35 66.8
+dev fresh62 909 45.45 66.8
+dev float63 1056 52.8 71.65
+dev base62 1079 53.95 73.05
+dev sal_single 974 48.7 68.65
+dev views_single 1064 53.2 72.45
+dev views_both 1056 52.8 72.05
+dev independent_archive 1100 55.0 73.25
+dev independent 1102 55.1 73.3
+dev two_views 1091 54.55 73.65
+dev dense 1093 54.65 73.9
+dev balanced_soft 1140 57.0 74.55
+dev balanced_ipf 1136 56.8 74.1
+dev two_balanced_ipf 1144 57.2 73.75
+dev dense_balanced_ipf 1124 56.2 75.55
+dev rank_prior_independent 1087 54.35 73.3
+dev rank_prior_resnet18 1136 56.8 79.7
+independent vs original63 {'gained': 88, 'lost': 43, 'net': 45, 'both_right': 1014, 'both_wrong': 855, 'pp': 2.25, 'ci95_pp': [1.15, 3.35], 'classes_better': 83, 'classes_worse': 38, 'top5': {'gained': 62, 'lost': 29, 'net': 33, 'both_right': 1404, 'both_wrong': 505, 'pp': 1.65}}
+independent vs resnet18 {'gained': 168, 'lost': 210, 'net': -42, 'both_right': 934, 'both_wrong': 688, 'pp': -2.1, 'ci95_pp': [-3.95, -0.15], 'classes_better': 147, 'classes_worse': 184, 'top5': {'gained': 86, 'lost': 214, 'net': -128, 'both_right': 1380, 'both_wrong': 320, 'pp': -6.4}}
+test original63 4155 51.9375 71.3875
+test resnet18 4584 57.3 79.95
+test archive62 3513 43.9125 64.825
+test fresh62 3514 43.925 64.9
+test float63 4151 51.8875 71.275
+test base62 4244 53.05 72.6875
+test sal_single 3928 49.1 67.8375
+test views_single 4226 52.825 72.2375
+test views_both 4217 52.7125 72.0
+test independent_archive 4287 53.5875 73.175
+test independent 4279 53.4875 73.1625
+test two_views 4251 53.1375 72.95
+test dense 4289 53.6125 73.75
+test balanced_soft 4334 54.175 73.4
+test balanced_ipf 4333 54.1625 73.1125
+test two_balanced_ipf 4332 54.15 72.7875
+test dense_balanced_ipf 4345 54.3125 73.8
+test rank_prior_independent 4221 52.7625 73.1625
+test rank_prior_resnet18 4569 57.1125 79.95
+independent vs original63 {'gained': 306, 'lost': 182, 'net': 124, 'both_right': 3973, 'both_wrong': 3539, 'pp': 1.55, 'ci95_pp': [1.0125, 2.1003124999999954], 'classes_better': 228, 'classes_worse': 127, 'top5': {'gained': 260, 'lost': 118, 'net': 142, 'both_right': 5593, 'both_wrong': 2029, 'pp': 1.775}}
+independent vs resnet18 {'gained': 637, 'lost': 942, 'net': -305, 'both_right': 3642, 'both_wrong': 2779, 'pp': -3.8125, 'ci95_pp': [-4.8375, -2.8125], 'classes_better': 231, 'classes_worse': 418, 'top5': {'gained': 350, 'lost': 893, 'net': -543, 'both_right': 5503, 'both_wrong': 1254, 'pp': -6.7875}}
+exact byte overlap dev and test 0
