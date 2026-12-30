@@ -21,7 +21,11 @@ python restore_scores.py
 python replay.py
 ~~~
 
-The downloader checks every part and every reconstructed file against [the archive manifest](results/score-archive.json). It resumes when valid parts already exist. It stores downloads in runtime/parts and arrays in imagenet/extension/evaluation. To use manually downloaded assets, pass `--parts PATH --offline`. An alternate output directory accepts `--dest PATH`. Then run `python replay.py PATH`.
+The downloader stores parts in `runtime/parts` and arrays in `imagenet/extension/evaluation`. Use `--parts PATH` for a different cache or `--dest PATH` for a different array directory. For the latter, run `python replay.py PATH`.
+
+To resume after an interruption, run the same restore command again. It checks existing arrays against [the archive manifest](results/score-archive.json) and fetches only the parts that overlap missing files. It verifies the SHA-256 of every part it uses and every array. A mismatched array stops the restore before any downloads. Inspect it and move it aside before retrying.
+
+With `--offline`, only the required parts must be present. If all 56 arrays are intact, `python restore_scores.py --offline` verifies them without a part cache or GitHub CLI. To test the restore logic on a small synthetic archive, run `python -m unittest test_restore_scores`.
 
 The CPU replay links the restored arrays into a temporary directory on the same filesystem. It uses the raw auxiliary responses, the packed 6.3 view components, both frequency vectors, development selection code and archived comparator ranks. It rebuilds and checks all 19 variants for every image. It does not run inference again. Linear algebra and floating-point rounding may vary between systems. Full-precision decisions are recorded in the per-image tables.
 
